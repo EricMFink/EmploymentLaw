@@ -20,21 +20,21 @@ Richard A. Bales, Jeffrey M. Hirsch, & Paul M. Secunda, Understanding Employment
 
 ## Grading
 
-Your final grade for this course will be based on two take-home writing assignments (30% each), peer assessment of contributions to group work (20%), and class participation (20%).[^syllabusABA] There will be no final exam.
+Your final grade for this course will be based on two take-home writing assignments (30% each), class participation (20%), and peer assessment of contributions to group work (20%).[^syllabusABA]
 
 ### _Take-Home Assignments_ 
 
 - I will provide instructions for each of these assignments at least one week before the due date (see _Schedule & Assignments_, below). You should submit each assignment to my faculty assistant, Jasmin Whitsett by email (jwhitsett4@elon.edu) or in person no later than 10:00am on the due date (see _Schedule & Assignments_ below). **Be sure to include your Exam ID number, _not your name_, at the top of your submissions.**
-- The use of generative AI for take-home assignments is not permitted. The purpose of the assignments is to give you an opportunity to demonstrate what you have learned and what you can do. Among the many reasons to avoid artificial intelligence,[^syllabusAI] the most compelling is that it demeans your own intelligence.
+- You may not use any form of generative AI in any manner for the take-home assignments. The purpose of the assignments is to give you an opportunity to demonstrate what you have learned and what you can do. Among the many problems with artificial intelligence, the most compelling is that it demeans your own actual intelligence. 
 
-### Group Work & Class Participation
+### Class Participation & Group Work
 
-- You will work in small groups on the practice simulation problems listed in the _Schedule & Assignments_ section of the syllabus. I will provide further information about this in class and will send instructions for each problem at least two days in advance of the scheduled date. 
-- The class participation component of your grade will be based on your constructive engagement in class discussions. This will include presenting at least one question about the assigned reading each week. You should send your questions to me by email before the class for which the reading is assigned.
+- The class participation component of your grade will be based on your constructive engagement in class discussions. This will include submitting at least one question about the assigned reading each week. You should send your questions to me by email before the class for which the reading is assigned.
+- You will be organized into small groups for in-class analysis and discussion of practice simulation problems. This will include peer assessment of each member's contribution to group work. I will provide more information about this during the first week of class. 
 
 ## Attendance
 
-You should let me know (in advance if feasible) if you are unable to attend class, will arrive late, or must leave early. I do not require an explanation of the reason, nor do I require a doctor's note or other documentation. 
+You should let me know (in advance if feasible) if you are unable to attend class, will arrive late, or must leave early. I do not need an explanation of the reason, nor do I require a doctor's note or other documentation.
 
 ## Disability Accommodations
 
@@ -46,76 +46,63 @@ The Law School [honor code](https://www.elon.edu/u/law/students/honor-code/) app
 
 # Schedule & Assignments
 
+#### 1. Employment as a Socio-Legal Relationship
+
 ### January 5 & 7
 
-#### Employment as a Socio-Legal Relationship
-
 - _Casebook_ Chap. 1
-- PROBLEM
+
+#### 2. Labor Organizing & Concerted Activity
 
 ### January 12 & 14
 
-#### Labor Organizing & Concerted Activity
-
 - _Casebook_ Chap. 2
-- PROBLEM
+
+#### 3. Identifying Employees & Employers
 
 ### January 19 & 21
 
-#### Establishing an Employment Relationship
-
 - _Casebook_ Chap. 3
-- PROBLEM
+
+#### 4. Recruitment & Hiring
 
 ### January 26 & 28
 
-#### Recruitment & Hiring
-
 - _Casebook_ Chap. 4
-- PROBLEM
+
+#### 5. Employer Control
 
 ### February 2 & 4
 
-#### Scope & Limits of Employer Control
-
 - _Casebook_ Chap. 5
-- PROBLEM
 
-### February 9 & 11 
+#### 6. Confidentiality & Loyalty
 
-#### Employee Dignity & Autonomy
+### February 9 & 11
 
 - _Casebook_ Chap. 6
-- PROBLEM
+
+#### 7. Wages & Hours
 
 ### February 16 & 18
-
-#### Confidentiality & Loyalty
-
 - _Casebook_ Chap. 7
-- PROBLEM
+
+#### 8. Employee Health & Safety
 
 ### February 23 & 25
 
-#### Wages & Hours
-
 - _Casebook_ Chap. 8
-- PROBLEM
+
+#### 9. Limits on At-Will Termination
 
 ### March 2 & 4
 
-#### Workplace Safety & Health
-
 - _Casebook_ Chap. 9
-- PROBLEM
 
 ### March 9 & 11
 
-#### Terminating Employment
+#### 10. Unemployment Compensation
 
 - _Casebook_ Chap. 10
-- PROBLEM
-
-[^syllabusAI]: It is an unreliable tool for legal research, as attorneys continue to learn the hard way. _See, e.g._, @WithersCityAberdeen_NDMiss2026; @MillerRegionsBank_NDAla2026; @MezuMezu_MdAppCt2025; @NolandLandFreeLP_CalCtApp2025; @GarnerKadinceInc_UtahCtApp2025. It consumes "a staggering amount of electricity" and water, imposing significant social and environmental costs. @Zewe_MITNews2025; @AIhasenvironmental2025; @Crawford2024. It makes you stupid. @Kosmyna_MITMediaLab2025. Its "current design and massive scaled deployment" corrodes "the institutions that support modern democratic life". @Hartzog2026.
 
 [^syllabusABA]: Consistent with [ABA Standard 310](https://www.americanbar.org/content/dam/aba/administrative/legal_education_and_admissions_to_the_bar/standards/2025-2026/2025-2026-standards-chapter-3.pdf), Elon Law School policy requires that "Each credit hour of in-class instructional time must also require at least two additional hours of out-of-class student work." Completion of the assigned reading for each class, the preparation of discussion questions, and the two take-home problems will satisfy this requirement.

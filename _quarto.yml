@@ -58,11 +58,6 @@ book:
         - 02-Main/chap10.qmd
         - 03-Back/ack.qmd
         - 03-Back/colophon.qmd
-    - part: Problems
-      chapters: 
-      - problems/confidentiality.qmd
-      - problems/loyalty.qmd
-      - problems/workers-comp.qmd
     - part: Appendix
       chapters: 
       - href: 04-Appendix/supplemental_reading.qmd
