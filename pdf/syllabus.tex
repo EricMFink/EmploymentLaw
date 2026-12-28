@@ -3,12 +3,12 @@
 % ====================
 
 \documentclass[11pt,letterpaper,twoside]{article}
-\usepackage[hmarginratio=1:1,top=1in,bottom=.75in,left=1.25in,right=1.25in]{geometry}
+\usepackage[hmarginratio=1:1,top=1in,bottom=.75in,left=1.5in,right=1.5in]{geometry}
 \usepackage{etoolbox}
 \usepackage{marginnote}
 \usepackage{sidenotes}
 \usepackage{needspace}
-\usepackage[defaultlines=4,all]{nowidow}
+\usepackage[defaultlines=3,all]{nowidow}
 \raggedbottom
 \usepackage{ragged2e}
 \setlength{\RaggedRightParindent}{0em}
@@ -37,23 +37,13 @@
 \definecolor{OffBlack}{HTML}{191919}
 \definecolor{Maroon}{HTML}{800000}
 \definecolor{TarHeelBlue}{HTML}{4b9cd3}
-\definecolor{DarkMidnightBlue}{HTML}{002D72}
+\definecolor{HopkinsBlue}{HTML}{002D72}
 \definecolor{RacingGreen}{HTML}{004225}
 
 \usepackage{fontspec}
-\setmainfont{Literata-Light.ttf}[
-	Path           = pdf/fonts/ ,
-    BoldFont       = Literata-Regular.ttf ,
-    ItalicFont     = Literata-LightItalic.ttf ,
-    BoldItalicFont = Literata-Italic.ttf ]
-\setsansfont{adelle-sans-light.otf}[
-	Path           = pdf/fonts/ ,
-    BoldFont       = adelle-sans-semibold.otf ,
-    ItalicFont     = adelle-sans-light-italic.otf ,
-    BoldItalicFont = adelle-sans-italic.otf ]
+\setmainfont{Athelas}[Mapping=tex-text]
+\setsansfont{Adelle Sans}[Mapping=tex-text]
 \setmonofont[Scale=0.90]{LFT Etica Mono}
-%\setmainfont{Athelas}[Mapping=tex-text]
-%\setsansfont{Adelle Sans}[Mapping=tex-text]
 
 \usepackage{textcomp}
 \usepackage{amssymb}
@@ -70,7 +60,7 @@
 \fancyfoot[C]{}
 \fancyfoot[R]{\tiny\texttt{$path$ Revised: \mydate\today}}
 \fancyfoot[L]{}
-\fancyhead[CE]{\textsc{$subject$}}
+\fancyhead[CE]{\textsc{$title$}}
 \fancyhead[CO]{\textsc{$institution$}}
 \fancyhead[LE]{\textsc{\thepage}}
 \fancyhead[LO]{\textsc{$term$}}
@@ -103,32 +93,32 @@
 
 % H1
 \titleformat{\section}[block]
-  {\needspace{4\baselineskip}\Large\bfseries\sffamily\color{Maroon}}
+  {\LARGE\sffamily\color{Maroon}}
   {}
   {0em}
   {}
-  [\vspace{-1.3em}\textcolor{Maroon}{\rule{\textwidth}{.5pt}}]
+
 % H2
 \titleformat{\subsection}[block]
-  {\needspace{4\baselineskip}\large\bfseries\itshape\rmfamily}
+  {\Large\rmfamily}
   {}
   {0em}
   {}
 % H3
 \titleformat{\subsubsection}[block]
-  {\needspace{6\baselineskip}\large\bfseries\rmfamily}
+  {\Large\rmfamily}
   {}
   {0em}
   {}
 % H4
 \titleformat{\paragraph}[block]
-  {\needspace{4\baselineskip}\normalsize\rmfamily\itshape\color{OffBlack}}
+  {\normalsize\rmfamily\itshape\color{OffBlack}}
   {}
   {0em}
   {}
 % H5
 \titleformat{\subparagraph}[block]
-  {\scriptsize\rmfamily}
+  {\footnotesize\rmfamily}
   {}
   {0em}
   {}
@@ -179,17 +169,17 @@ $if(notesymbols)$\renewcommand{\thefootnote}{\fnsymbol{footnote}}$endif$
 \usepackage[unicode=true]{hyperref}
 \hypersetup{%
   colorlinks=true,
-  allcolors=DarkMidnightBlue,
+  allcolors=HopkinsBlue,
   breaklinks=true,
   pdfusetitle=true,
   pdfauthor={$author$},
   pdftitle={$title$},
-  \$if(subject)$
+  $if(subject)$
   pdfsubject={$subject$},
-  \$endif$
-  \$if(keywords)$
-  pdfkeywords={$for(keywords)$$keywords$$sep$, \$endfor$},
-  \$endif$
+  $endif$
+  $if(keywords)$
+  pdfkeywords={$for(keywords)$$keywords$$sep$, $endfor$},
+  $endif$
   pdfproducer=LateX via pandoc,
   pdfcreator=LateX via pandoc
 }
@@ -202,27 +192,26 @@ $if(notesymbols)$\renewcommand{\thefootnote}{\fnsymbol{footnote}}$endif$
 
 \color{OffBlack}
 
-{\huge\bfseries\sffamily\color{Maroon}{$title$}}
+{\huge\sffamily\color{Maroon}{$title$}}
 
-\vspace{1em}
 \subparagraph{$institution$}
 \subparagraph{$term$}
 $if(room)$\subparagraph{$room$}$endif$
 $if(meets)$\subparagraph{$meets$}$endif$
 \vspace{1em}
 
-{\small\bfseries\itshape{Professor}}
+{\itshape{Professor}}
 \subparagraph{Eric M. Fink} 
 \subparagraph{efink@elon.edu}
 \subparagraph{336.279.9334} 
 \subparagraph{Office Hours: {\url{calendly.com/emfink/}}}
 $if(ta)$
 \vspace{1em}
-{\small\bfseries\itshape{Teaching Assistant}}
+{\subparagraph{Teaching Assistant}}
 \subparagraph{$ta$}
 \subparagraph{$ta-email$}
 $endif$
-\vspace{2em}
+\vspace{1em}
 
 \needspace{1\baselineskip}
 

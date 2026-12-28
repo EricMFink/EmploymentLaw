@@ -24,7 +24,7 @@ Your final grade for this course will be based on two take-home writing assignme
 
 ### _Take-Home Assignments_ 
 
-- I will provide instructions for each of these assignments at least one week before the due date (see _Schedule & Assignments_, below). You should submit each assignment to my faculty assistant, Jasmin Whitsett by email (jwhitsett4@elon.edu) or in person no later than 10:00am on the due date (see _Schedule & Assignments_ below). **Be sure to include your Exam ID number, _not your name_, at the top of your submissions.**
+- I will provide instructions for each assignment at least one week before the due date. You should submit each assignment to Jasmin Whitsett by email (jwhitsett4@elon.edu) or in person no later than 10:00am on the due date (see _Schedule & Assignments_ below). **Be sure to include your Exam ID number, _not your name_, at the top of your submissions.**
 - You may not use any form of generative AI in any manner for the take-home assignments. The purpose of the assignments is to give you an opportunity to demonstrate what you have learned and what you can do. Among the many problems with artificial intelligence, the most compelling is that it demeans your own actual intelligence. 
 
 ### Class Participation & Group Work
@@ -46,63 +46,72 @@ The Law School [honor code](https://www.elon.edu/u/law/students/honor-code/) app
 
 # Schedule & Assignments
 
-#### 1. Employment as a Socio-Legal Relationship
+### 1. Employment as a Socio-Legal Relationship
 
 ### January 5 & 7
 
 - _Casebook_ Chap. 1
 
-#### 2. Labor Organizing & Concerted Activity
+### 2. Labor Organizing & Concerted Activity
 
-### January 12 & 14
+#### January 12 & 14
 
 - _Casebook_ Chap. 2
 
-#### 3. Identifying Employees & Employers
+### 3. Identifying Employees & Employers
 
-### January 19 & 21
+#### January 19 & 21
 
 - _Casebook_ Chap. 3
 
-#### 4. Recruitment & Hiring
+### 4. Recruitment & Hiring
 
-### January 26 & 28
+#### January 26 & 28
 
 - _Casebook_ Chap. 4
 
-#### 5. Employer Control
+### 5. Employer Control
 
-### February 2 & 4
+#### February 2 & 4
 
 - _Casebook_ Chap. 5
 
-#### 6. Confidentiality & Loyalty
+### Take-Home Assignment 1: Due February 8
 
-### February 9 & 11
+    
+
+### 6. Confidentiality & Loyalty
+
+#### February 9 & 11
 
 - _Casebook_ Chap. 6
 
-#### 7. Wages & Hours
+### 7. Wages & Hours
 
-### February 16 & 18
+#### February 16 & 18
+
 - _Casebook_ Chap. 7
 
-#### 8. Employee Health & Safety
+### 8. Employee Health & Safety
 
-### February 23 & 25
+#### February 23 & 25
 
 - _Casebook_ Chap. 8
 
-#### 9. Limits on At-Will Termination
+_n.b._ On February 23, we will meet in Room 206. 
 
-### March 2 & 4
+### 9. Limits on At-Will Termination
+
+#### March 2 & 4
 
 - _Casebook_ Chap. 9
 
-### March 9 & 11
+### 10. Unemployment Compensation
 
-#### 10. Unemployment Compensation
+#### March 9 & 11
 
 - _Casebook_ Chap. 10
+
+### Take-Home Assignment 2: Due March 15
 
 [^syllabusABA]: Consistent with [ABA Standard 310](https://www.americanbar.org/content/dam/aba/administrative/legal_education_and_admissions_to_the_bar/standards/2025-2026/2025-2026-standards-chapter-3.pdf), Elon Law School policy requires that "Each credit hour of in-class instructional time must also require at least two additional hours of out-of-class student work." Completion of the assigned reading for each class, the preparation of discussion questions, and the two take-home problems will satisfy this requirement.
