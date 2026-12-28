@@ -22,10 +22,10 @@ format:
     number-sections: true
     number-depth: 2
     template-partials:
-      - "pdf/partials/before-body.tex"
-      - "pdf/partials/after-body.tex"
+      - "partials/before-body.tex"
+      - "partials/after-body.tex"
     include-in-header:
-      - "pdf/partials/in-header.tex"
+      - "partials/in-header.tex"
     linkcolor: DarkMidnightBlue
     citecolor: DarkMidnightBlue
     urlcolor: DarkMidnightBlue
@@ -37,40 +37,34 @@ format:
     keep-tex: false
     output-file: EmploymentLawCasebook
 filters:
-  - multibib
   - latex-environment
 validate-yaml: false
 environments: [legalcode]
-commands: [casesection,casesubsection,casesubsubsection]
-bibliography: 
-  cases: refs/cases.yaml
-  statutes: refs/statutes.yaml
-  other: refs/other.yaml
-csl: refs/indigobook-inline.csl
-citation-abbreviations: refs/abbreviations.json
-suppress-bibliography: false
-citeproc: false
+bibliography: ../refs/Library.yaml
+csl: ../refs/indigobook-inline.csl
+citation-abbreviations: ../refs/abbreviations.json
+suppress-bibliography: true
 ---
 
-{{< include /02-Main/chap1.qmd >}}
+{{< include ../02-Main/chap1.qmd >}}
 
-{{< include /02-Main/chap2.qmd >}}
+{{< include ../02-Main/chap2.qmd >}}
 
-{{< include /02-Main/chap3.qmd >}}
+{{< include ../02-Main/chap3.qmd >}}
 
-{{< include /02-Main/chap4.qmd >}}
+{{< include ../02-Main/chap4.qmd >}}
 
-{{< include /02-Main/chap5.qmd >}}
+{{< include ../02-Main/chap5.qmd >}}
 
-{{< include /02-Main/chap6.qmd >}}
+{{< include ../02-Main/chap6.qmd >}}
 
-{{< include /02-Main/chap7.qmd >}}
+{{< include ../02-Main/chap7.qmd >}}
 
-{{< include /02-Main/chap8.qmd >}}
+{{< include ../02-Main/chap8.qmd >}}
 
-{{< include /02-Main/chap9.qmd >}}
+{{< include ../02-Main/chap9.qmd >}}
 
-{{< include /02-Main/chap10.qmd >}}
+{{< include ../02-Main/chap10.qmd >}}
 
 \pagestyle{plain.scrheadings}
 
